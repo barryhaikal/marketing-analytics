@@ -1,0 +1,5 @@
+,outcome,contrast,n_a,n_b,diff_within_brand,p_perm
+0,log_ctr,Late reveal vs Value-first (<=3s),54,114,0.08582813374316446,0.453
+1,log_ctr,Early build-up vs Value-first (<=3s),50,114,-0.23158700117965692,0.055
+2,elogit_cr,Late reveal vs Value-first (<=3s),54,114,-0.17936209544621504,0.2932
+3,elogit_cr,Early build-up vs Value-first (<=3s),50,114,0.10499520040920858,0.5832
